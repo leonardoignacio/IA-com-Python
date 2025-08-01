@@ -1,0 +1,51 @@
+id,nome,idade,email,compras,cidade
+1,Ana,28,ana@email.com,5,São Paulo
+2,Bruno,35,bruno@email.com,3,Rio de Janeiro
+3,Camila,40,camila@email.com,7,Curitiba
+4,Daniel,22,daniel@email.com,1,Belo Horizonte
+5,Elena,31,elena@email.com,0,Recife
+6,Felipe,27,felipe@email.com,10,Porto Alegre
+7,Gabriela,36,gabriela@email.com,8,Campinas
+8,Henrique,44,henrique@email.com,4,Salvador
+9,Isabela,29,isabela@email.com,6,Natal
+10,Jorge,50,jorge@email.com,2,Fortaleza
+11,Karina,33,karina@email.com,9,Florianópolis
+12,Lucas,39,lucas@email.com,7,Goiânia
+13,Mariana,41,mariana@email.com,11,Santos
+14,Nivaldo,46,nivaldo@email.com,0,Londrina
+15,Olivia,25,olivia@email.com,5,Sorocaba
+16,Paulo,32,paulo@email.com,3,Manaus
+17,Queila,37,queila@email.com,6,Vitória
+18,Rodrigo,30,rodrigo@email.com,12,Joinville
+19,Sabrina,26,sabrina@email.com,4,Maceió
+20,Thiago,43,thiago@email.com,7,Teresina
+21,Vanessa,34,vanessa@email.com,2,Uberlândia
+22,Wagner,38,wagner@email.com,5,Aracaju
+23,Xuxa,45,xuxa@email.com,1,Campo Grande
+24,Yuri,31,yuri@email.com,6,João Pessoa
+25,Zuleica,28,zuleica@email.com,8,Blumenau
+26,Alberto,40,alberto@email.com,3,Boa Vista
+27,Bianca,36,bianca@email.com,9,Caxias do Sul
+28,Caio,29,caio@email.com,0,Macapá
+29,Diana,33,diana@email.com,7,Palmas
+30,Eduardo,47,eduardo@email.com,4,Ribeirão Preto
+31,Fernanda,26,fernanda@email.com,6,Anápolis
+32,Gustavo,39,gustavo@email.com,10,Itajaí
+33,Heloísa,35,heloisa@email.com,5,Petrolina
+34,Ivan,42,ivan@email.com,2,Marabá
+35,Juliana,30,juliana@email.com,8,Caruaru
+36,Kleber,44,kleber@email.com,1,Ilhéus
+37,Larissa,27,larissa@email.com,6,Barueri
+38,Marcelo,38,marcelo@email.com,3,Franca
+39,Natália,31,natalia@email.com,9,Taubaté
+40,Otávio,45,otavio@email.com,0,Itabuna
+41,Patrícia,33,patricia@email.com,7,Chapecó
+42,Quintino,48,quintino@email.com,4,Vitória da Conquista
+43,Rafaela,29,rafaela@email.com,6,Passo Fundo
+44,Sandro,36,sandro@email.com,11,Juiz de Fora
+45,Tatiane,41,tatiane@email.com,2,Araraquara
+46,Ubirajara,50,ubirajara@email.com,5,Sete Lagoas
+47,Valéria,28,valeria@email.com,3,Crato
+48,Washington,39,washington@email.com,8,Itapetininga
+49,Ximena,34,ximena@email.com,1,Catanduva
+50,Yasmin,25,yasmin@email.com,6,Marília
